@@ -1,0 +1,930 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Official Publications of Malacampa National High School</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gold: {
+                            light: '#f2c16d',
+                            DEFAULT: '#e09f3e',
+                            dark: '#b8771d',
+                        },
+                        maroon: {
+                            light: '#cc4b4c',
+                            DEFAULT: '#9e2a2b',
+                            dark: '#6b191a',
+                        },
+                        teal: {
+                            light: '#4f8594',
+                            DEFAULT: '#335c67',
+                            dark: '#1e383f',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'Georgia', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght=0,600;0,700;0,800;1,600&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: #1e383f;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #e09f3e;
+            border-radius: 4px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+            background: #9e2a2b;
+        }
+        .glow-hover:hover {
+            box-shadow: 0 0 15px rgba(224, 159, 62, 0.4);
+        }
+    </style>
+</head>
+<body class="bg-slate-900 text-slate-100 font-sans selection:bg-gold selection:text-slate-900 overflow-x-hidden">
+
+    <!-- Navigation Bar -->
+    <nav class="fixed top-0 left-0 w-full bg-teal-dark/95 backdrop-blur-md z-50 border-b border-teal/30 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Branding -->
+                <div class="flex items-center space-x-3">
+                    <div class="w-12 h-12 rounded-full bg-gradient-to-tr from-gold to-maroon flex items-center justify-center text-white shadow-lg overflow-hidden border border-gold/30">
+                        <span class="font-serif font-bold text-xl text-slate-900">MN</span>
+                    </div>
+                    <div>
+                        <span class="block font-serif font-bold text-lg md:text-xl tracking-wide text-gold">Malacampa NHS</span>
+                        <span class="block text-[10px] uppercase tracking-widest text-teal-light -mt-1">1nnervoice x Kadawyan</span>
+                    </div>
+                </div>
+
+                <!-- Desktop Navigation Menu -->
+                <div class="hidden md:flex items-center space-x-6">
+                    <a href="#hero" class="text-slate-300 hover:text-gold transition-colors font-medium text-sm">Home</a>
+                    <a href="#about" class="text-slate-300 hover:text-gold transition-colors font-medium text-sm">About Us</a>
+                    <a href="#publications" class="text-slate-300 hover:text-gold transition-colors font-medium text-sm">The Publications</a>
+                    <a href="#editorial" class="text-slate-300 hover:text-gold transition-colors font-medium text-sm">Editorial Board & Staff</a>
+                    <a href="#join" class="px-4 py-2 bg-gradient-to-r from-maroon to-maroon-dark hover:from-gold hover:to-gold-dark text-white hover:text-slate-900 rounded-full font-semibold text-sm transition-all duration-300 shadow-md transform hover:-translate-y-0.5">
+                        <i class="fa-solid fa-pen-nib mr-2"></i>Apply Now
+                    </a>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden">
+                    <button id="mobile-menu-btn" class="p-2 rounded-md text-slate-300 hover:text-gold focus:outline-none">
+                        <i class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu (Hidden by default) -->
+        <div id="mobile-menu" class="hidden md:hidden bg-teal-dark border-b border-teal/40 transition-all duration-300">
+            <div class="px-2 pt-2 pb-4 space-y-1 sm:px-3 text-center">
+                <a href="#hero" class="block px-3 py-2 rounded-md text-base font-medium text-slate-300 hover:text-gold hover:bg-teal-light/20 transition-all">Home</a>
+                <a href="#about" class="block px-3 py-2 rounded-md text-base font-medium text-slate-300 hover:text-gold hover:bg-teal-light/20 transition-all">About Us</a>
+                <a href="#publications" class="block px-3 py-2 rounded-md text-base font-medium text-slate-300 hover:text-gold hover:bg-teal-light/20 transition-all">The Publications</a>
+                <a href="#editorial" class="block px-3 py-2 rounded-md text-base font-medium text-slate-300 hover:text-gold hover:bg-teal-light/20 transition-all">Editorial Board & Staff</a>
+                <a href="#join" class="block mx-4 my-2 px-4 py-2.5 bg-gradient-to-r from-maroon to-gold text-white rounded-full font-semibold text-sm transition-all">Join the Press</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="relative pt-32 pb-24 md:py-48 flex items-center justify-center overflow-hidden bg-gradient-to-b from-teal-dark via-slate-900 to-slate-950">
+        <!-- Abstract glowing assets behind text -->
+        <div class="absolute top-1/4 left-1/4 w-96 h-96 rounded-full bg-teal/10 blur-3xl -z-10 animate-pulse"></div>
+        <div class="absolute bottom-1/4 right-1/4 w-96 h-96 rounded-full bg-maroon/10 blur-3xl -z-10 animate-pulse" style="animation-delay: 2s;"></div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+            <!-- Badge -->
+            <div class="inline-flex items-center space-x-2 px-4 py-1.5 rounded-full bg-teal/30 border border-teal-light/40 text-gold text-xs font-semibold tracking-widest uppercase mb-6 animate-bounce">
+                <i class="fa-solid fa-quote-left"></i>
+                <span>words that raise, voices that rise</span>
+                <i class="fa-solid fa-quote-right"></i>
+            </div>
+
+            <!-- Title -->
+            <h1 class="text-4xl sm:text-6xl md:text-7xl font-serif font-black tracking-tight mb-6">
+                <span class="text-white block">MALACAMPA NATIONAL HIGH SCHOOL</span>
+                <span class="bg-gradient-to-r from-gold via-maroon-light to-gold bg-clip-text text-transparent italic tracking-wide mt-2 block font-semibold text-3xl sm:text-4xl md:text-5xl">
+                    The 1nnervoice x Kadawyan
+                </span>
+            </h1>
+
+            <!-- Subtitle -->
+            <p class="max-w-2xl mx-auto text-base sm:text-lg text-slate-300 mb-10 leading-relaxed">
+                Welcome to the official hub of campus journalism at Malacampa National High School, Tarlac. Discover the narratives, expressions, and voices that define our student body.
+            </p>
+
+            <!-- Dual publications CTA panels -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto">
+                <!-- Kadawyan Card -->
+                <a href="#publications-section" onclick="switchPublication('kadawyan')" class="group relative overflow-hidden rounded-2xl border border-maroon/30 bg-gradient-to-br from-slate-900 to-maroon/20 p-8 transition-all duration-300 hover:border-maroon hover:-translate-y-1 hover:shadow-2xl hover:shadow-maroon/10 text-left">
+                    <div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity">
+                        <i class="fa-solid fa-feather text-8xl text-maroon-light"></i>
+                    </div>
+                    <div class="inline-flex items-center justify-center w-12 h-12 rounded-lg bg-maroon text-white mb-4">
+                        <span class="font-serif font-bold text-xl">K</span>
+                    </div>
+                    <h3 class="text-2xl font-serif font-bold text-white mb-2 flex items-center group-hover:text-gold transition-colors">
+                        Kadawyan 
+                        <i class="fa-solid fa-arrow-right text-sm ml-2 opacity-0 group-hover:opacity-100 group-hover:translate-x-1 transition-all"></i>
+                    </h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        The official Filipino publication. Upholding traditions, highlighting local cultural realities, and fighting for Truth in the native tongue.
+                    </p>
+                    <div class="mt-4 flex items-center text-xs text-maroon-light font-bold uppercase tracking-widest">
+                        <span>Pahayagang Filipino</span>
+                        <span class="mx-2">•</span>
+                        <span>Dangal at Katotohanan</span>
+                    </div>
+                </a>
+
+                <!-- The 1nnervoice Card -->
+                <a href="#publications-section" onclick="switchPublication('innervoice')" class="group relative overflow-hidden rounded-2xl border border-teal/30 bg-gradient-to-br from-slate-900 to-teal/20 p-8 transition-all duration-300 hover:border-gold hover:-translate-y-1 hover:shadow-2xl hover:shadow-gold/10 text-left">
+                    <div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity">
+                        <i class="fa-solid fa-microphone-lines text-8xl text-gold"></i>
+                    </div>
+                    <div class="inline-flex items-center justify-center w-12 h-12 rounded-lg bg-gold text-slate-950 mb-4">
+                        <span class="font-sans font-black text-xl">1V</span>
+                    </div>
+                    <h3 class="text-2xl font-serif font-bold text-white mb-2 flex items-center group-hover:text-gold transition-colors">
+                        The 1nnervoice 
+                        <i class="fa-solid fa-arrow-right text-sm ml-2 opacity-0 group-hover:opacity-100 group-hover:translate-x-1 transition-all"></i>
+                    </h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        The official English publication. Championing critical discourse, creative insights, and providing a direct amplifier for student voices.
+                    </p>
+                    <div class="mt-4 flex items-center text-xs text-gold font-bold uppercase tracking-widest">
+                        <span>English Medium</span>
+                        <span class="mx-2">•</span>
+                        <span>Empowered Expression</span>
+                    </div>
+                </a>
+            </div>
+
+            <!-- Scroll Indicator -->
+            <div class="mt-16 animate-bounce">
+                <a href="#about" class="inline-block p-2 rounded-full border border-slate-700 bg-slate-850 hover:border-gold transition-colors">
+                    <i class="fa-solid fa-chevron-down text-slate-400 hover:text-gold"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-24 bg-slate-950 border-y border-teal/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Left: Content details -->
+                <div class="lg:col-span-7 space-y-6">
+                    <div class="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-teal/20 border border-teal-light/20 text-teal-light text-xs font-semibold tracking-wider uppercase">
+                        <span>Background & Legacy</span>
+                    </div>
+                    <h2 class="text-3xl sm:text-4xl font-serif font-bold text-white leading-tight">
+                        Serving the Malacampa Community Through Responsible Journalism
+                    </h2>
+                    <p class="text-slate-300 leading-relaxed">
+                        Malacampa National High School's school paper division stands as a testament to the power of campus journalism in nurturing democratic values, academic excellence, and community involvement.
+                    </p>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        We actively promote the values of critical thinking, journalistic integrity, and ethical writing, ensuring that our campus journalists are equipped with high professional standards, investigative skills, and digital proficiency.
+                    </p>
+                    
+                    <!-- Stats / Pillars grid -->
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 pt-6">
+                        <div class="p-4 bg-slate-900 rounded-xl border border-teal/10">
+                            <span class="block text-3xl font-bold text-gold font-serif mb-1">02</span>
+                            <span class="text-xs uppercase tracking-widest text-slate-400">Distinguished Papers</span>
+                        </div>
+                        <div class="p-4 bg-slate-900 rounded-xl border border-teal/10">
+                            <span class="block text-3xl font-bold text-maroon font-serif mb-1">11+</span>
+                            <span class="text-xs uppercase tracking-widest text-slate-400">Journalism Fields</span>
+                        </div>
+                        <div class="p-4 bg-slate-900 rounded-xl border border-teal/10">
+                            <span class="block text-3xl font-bold text-teal-light font-serif mb-1">100%</span>
+                            <span class="text-xs uppercase tracking-widest text-slate-400">Student-Led</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Visual Card with Pillars -->
+                <div class="lg:col-span-5 relative">
+                    <div class="absolute -inset-1 rounded-2xl bg-gradient-to-r from-teal via-gold to-maroon opacity-30 blur-xl"></div>
+                    <div class="relative bg-slate-900 p-8 rounded-2xl border border-slate-800 space-y-6">
+                        <h3 class="text-xl font-serif font-bold text-white">Our Core Pillars</h3>
+                        
+                        <div class="flex items-start space-x-4">
+                            <div class="flex-shrink-0 w-10 h-10 rounded-lg bg-teal/20 text-teal-light flex items-center justify-center">
+                                <i class="fa-solid fa-scale-balanced"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gold text-sm">Truth & Objectivity</h4>
+                                <p class="text-xs text-slate-400 mt-1">Striving to report events precisely as they occur, providing factual contexts without bias.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start space-x-4">
+                            <div class="flex-shrink-0 w-10 h-10 rounded-lg bg-maroon/20 text-maroon-light flex items-center justify-center">
+                                <i class="fa-solid fa-graduation-cap"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gold text-sm">Empowerment & Education</h4>
+                                <p class="text-xs text-slate-400 mt-1">Teaching and training students in technical skills like writing, designing, broadcasting, and critical research.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start space-x-4">
+                            <div class="flex-shrink-0 w-10 h-10 rounded-lg bg-gold/20 text-gold flex items-center justify-center">
+                                <i class="fa-solid fa-bullhorn"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gold text-sm">Community Advocacy</h4>
+                                <p class="text-xs text-slate-400 mt-1">Voicing the school community's unique concerns, achievements, and aspirations.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Publications Showcase Section -->
+    <section id="publications" class="py-24 bg-gradient-to-b from-slate-950 via-slate-900 to-slate-950">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-gold font-bold uppercase tracking-wider text-xs">Explore Our Dual Branches</span>
+                <h2 id="publications-section" class="text-4xl font-serif font-bold text-white mt-2 mb-4">Inside the Publications</h2>
+                <p class="text-slate-300">
+                    Switch between our Filipino and English papers to understand their unique directions, design aesthetic, and identities.
+                </p>
+
+                <!-- Toggle buttons -->
+                <div class="inline-flex p-1.5 rounded-full bg-slate-950 border border-slate-800 mt-8">
+                    <button onclick="switchPublication('kadawyan')" id="btn-kadawyan" class="px-6 py-2.5 rounded-full font-serif font-bold text-sm transition-all duration-300 flex items-center space-x-2 bg-maroon text-white shadow-lg">
+                        <i class="fa-solid fa-feather mr-2"></i>Kadawyan
+                    </button>
+                    <button onclick="switchPublication('innervoice')" id="btn-innervoice" class="px-6 py-2.5 rounded-full font-sans font-bold text-sm transition-all duration-300 flex items-center space-x-2 text-slate-400 hover:text-gold">
+                        <i class="fa-solid fa-microphone-lines mr-2"></i>The 1nnervoice
+                    </button>
+                </div>
+            </div>
+
+            <!-- Kadawyan Section Frame -->
+            <div id="pane-kadawyan" class="transition-all duration-500 transform opacity-100 scale-100">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 bg-gradient-to-br from-slate-950 to-maroon/10 p-8 sm:p-12 rounded-3xl border border-maroon/20">
+                    <div class="lg:col-span-7 space-y-6">
+                        <div class="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-maroon/20 text-maroon-light border border-maroon/30 text-xs font-semibold uppercase tracking-wider">
+                            <span>KADAWYAN — FILIPINO PLATFORM</span>
+                        </div>
+                        <h3 class="text-4xl font-serif font-bold text-white">"Katutubong Ugat, Makabagong Pagpapahayag"</h3>
+                        <p class="text-slate-300 leading-relaxed">
+                            Mula sa salitang Iloko na <strong>"Kadawyan"</strong> na nangangahulugang "nakaugalian," "kultura," o "tradisyon," ang aming pahayagang Filipino ay sumasalamin sa katatagan at mayamang pamana ng komunidad ng Malacampa.
+                        </p>
+                        <p class="text-slate-400 text-sm leading-relaxed">
+                            Layunin ng Kadawyan na ihatid ang mga pinakasariwang balita, mapanuring lathalain, at makabagbag-damdaming editoryal gamit ang pambansang wika. Ipinagtatanggol nito ang karapatan ng bawat mag-aaral at naglilinang ng masidhing pagmamahal sa bayan.
+                        </p>
+
+                        <div class="border-t border-maroon/20 pt-6 space-y-4">
+                            <h4 class="font-bold text-gold uppercase tracking-wider text-xs">Pangunahing Nilalaman:</h4>
+                            <div class="grid grid-cols-2 gap-4">
+                                <div class="flex items-center space-x-2 text-sm text-slate-300">
+                                    <i class="fa-solid fa-check text-maroon-light"></i>
+                                    <span>Pagsulat ng Balita</span>
+                                </div>
+                                <div class="flex items-center space-x-2 text-sm text-slate-300">
+                                    <i class="fa-solid fa-check text-maroon-light"></i>
+                                    <span>Pangulong Tudling</span>
+                                </div>
+                                <div class="flex items-center space-x-2 text-sm text-slate-300">
+                                    <i class="fa-solid fa-check text-maroon-light"></i>
+                                    <span>Lathalain at Isport</span>
+                                </div>
+                                <div class="flex items-center space-x-2 text-sm text-slate-300">
+                                    <i class="fa-solid fa-check text-maroon-light"></i>
+                                    <span>Agham, Teknolohiya at Pagsasahimpapawid</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-5 flex flex-col justify-between space-y-6 bg-slate-900/60 p-6 rounded-2xl border border-maroon/10">
+                        <div class="text-center p-8 bg-slate-950/80 rounded-xl border border-maroon/20 relative overflow-hidden">
+                            <!-- Simulated Newspaper Cover -->
+                            <div class="absolute -top-12 -right-12 w-24 h-24 bg-maroon/30 rounded-full blur-xl"></div>
+                            <span class="text-5xl font-serif font-black text-maroon opacity-30 select-none block mb-4">KADAWYAN</span>
+                            <div class="w-16 h-1 w-full bg-gradient-to-r from-transparent via-maroon to-transparent mx-auto mb-4"></div>
+                            <p class="text-xs text-slate-400 italic">"Makatarungang Pamamahayag para sa Mapagpalayang Edukasyon"</p>
+                        </div>
+                        
+                        <div class="bg-maroon/10 border-l-4 border-maroon p-4 rounded-r-lg">
+                            <span class="block text-xs font-bold text-maroon-light uppercase tracking-wider">Susing Katangian:</span>
+                            <p class="text-xs text-slate-300 mt-1 italic">
+                                Masusing nagbabantay sa mga isyung pampaaralan at nagbibigay-boses sa mga mag-aaral ng Malacampa gamit ang mapagpalayang pamamahayag.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- The 1nnervoice Section Frame (Hidden by default) -->
+            <div id="pane-innervoice" class="hidden transition-all duration-500 transform opacity-0 scale-95">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 bg-gradient-to-br from-slate-950 to-teal/10 p-8 sm:p-12 rounded-3xl border border-teal/20">
+                    <div class="lg:col-span-7 space-y-6">
+                        <div class="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-gold/20 text-gold border border-gold/30 text-xs font-semibold uppercase tracking-wider">
+                            <span>THE 1NNERVOICE — ENGLISH PLATFORM</span>
+                        </div>
+                        <h3 class="text-4xl font-serif font-bold text-white">"The Resonance of Truth and Intellect"</h3>
+                        <p class="text-slate-300 leading-relaxed">
+                            Formed to amplify raw ideas, analysis, and perspective, <strong>The 1nnervoice</strong> (stylized with "1" to represent unity and primary truth) represents the intellectual core of the student body.
+                        </p>
+                        <p class="text-slate-400 text-sm leading-relaxed">
+                            It highlights student life, challenges, innovative endeavors in science, deep sports analysis, radio/TV broadcasting, and editorial stances that critique and build up Malacampa National High School.
+                        </p>
+
+                        <div class="border-t border-teal/20 pt-6 space-y-4">
+                            <h4 class="font-bold text-gold uppercase tracking-wider text-xs">Primary Disciplines covered:</h4>
+                            <div class="grid grid-cols-2 gap-4">
+                                <div class="flex items-center space-x-2 text-sm text-slate-300">
+                                    <i class="fa-solid fa-check text-gold"></i>
+                                    <span>Investigative News</span>
+                                </div>
+                                <div class="flex items-center space-x-2 text-sm text-slate-300">
+                                    <i class="fa-solid fa-check text-gold"></i>
+                                    <span>Thoughtful Editorials</span>
+                                </div>
+                                <div class="flex items-center space-x-2 text-sm text-slate-300">
+                                    <i class="fa-solid fa-check text-gold"></i>
+                                    <span>Avant-Garde Features</span>
+                                </div>
+                                <div class="flex items-center space-x-2 text-sm text-slate-300">
+                                    <i class="fa-solid fa-check text-gold"></i>
+                                    <span>Sports, Sci-Tech & Broadcasting</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-5 flex flex-col justify-between space-y-6 bg-slate-900/60 p-6 rounded-2xl border border-teal/10">
+                        <div class="text-center p-8 bg-slate-950/80 rounded-xl border border-teal/20 relative overflow-hidden">
+                            <div class="absolute -top-12 -right-12 w-24 h-24 bg-teal/30 rounded-full blur-xl"></div>
+                            <span class="text-5xl font-serif font-black text-gold opacity-30 select-none block mb-4">THE 1V</span>
+                            <div class="w-16 h-1 w-full bg-gradient-to-r from-transparent via-gold to-transparent mx-auto mb-4"></div>
+                            <p class="text-xs text-slate-400 italic">"Amplifying Student Visions, Uplifting Campus Truths"</p>
+                        </div>
+                        
+                        <div class="bg-gold/15 border-l-4 border-gold p-4 rounded-r-lg">
+                            <span class="block text-xs font-bold text-gold uppercase tracking-wider">Defining Motto:</span>
+                            <p class="text-xs text-slate-300 mt-1 italic">
+                                Bringing local campus stories to the global front. Bridging critical thinking with high creative execution.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Editorial Board Section -->
+    <section id="editorial" class="py-24 bg-slate-950">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-maroon-light font-bold uppercase tracking-wider text-xs">Meet the Sentinels of Truth</span>
+                <h2 class="text-4xl font-serif font-bold text-white mt-2 mb-4">Editorial Board & Publication Staff</h2>
+                <p class="text-slate-300">
+                    The leadership team and technical staff responsible for our campus voices. Selected using standard NSPC guidelines and divisions.
+                </p>
+
+                <!-- Board Select Switcher -->
+                <div class="flex justify-center space-x-4 mt-8">
+                    <button onclick="toggleBoard('board-filipino')" id="tab-board-filipino" class="px-5 py-2 rounded-full font-bold text-xs uppercase tracking-widest transition-all duration-300 bg-maroon text-white border border-maroon">
+                        Kadawyan (Filipino)
+                    </button>
+                    <button onclick="toggleBoard('board-english')" id="tab-board-english" class="px-5 py-2 rounded-full font-bold text-xs uppercase tracking-widest transition-all duration-300 bg-slate-900 text-slate-400 hover:text-gold border border-slate-800">
+                        The 1nnervoice (English)
+                    </button>
+                </div>
+            </div>
+
+            <!-- FILIPINO BOARD (Kadawyan) -->
+            <div id="board-filipino" class="transition-all duration-500 transform opacity-100 scale-100 space-y-16">
+                
+                <!-- Section Header -->
+                <div class="text-center border-b border-maroon/20 pb-4 max-w-xl mx-auto">
+                    <h3 class="font-serif font-black text-2xl text-white tracking-wider">ANG PATNUGUTAN (EDITORIAL BOARD)</h3>
+                    <p class="text-xs text-slate-400 mt-1 uppercase tracking-widest text-gold">Gabay sa Katotohanan at Dangal</p>
+                </div>
+
+                <!-- Org Chart Hierarchy Layout -->
+                <div class="space-y-12">
+                    
+                    <!-- Top Tier: Editor-in-Chief / Ulong Patnugot -->
+                    <div class="flex justify-center">
+                        <div class="relative bg-gradient-to-b from-maroon/20 to-slate-900 p-6 rounded-2xl border-2 border-maroon text-center max-w-sm w-full shadow-xl">
+                            <div class="absolute -top-6 left-1/2 -translate-x-1/2 w-12 h-12 rounded-full bg-maroon flex items-center justify-center border-2 border-slate-950 text-white shadow-lg">
+                                <i class="fa-solid fa-crown text-sm"></i>
+                            </div>
+                            <div class="mt-4">
+                                <span class="text-gold font-bold text-xs uppercase tracking-wider block mb-1">Ulong Patnugot (Editor-in-Chief)</span>
+                                <h4 class="text-lg font-serif font-bold text-white">Elisha A. Bravo</h4>
+                                <p class="text-xs text-slate-400 italic mt-1">"Nagsisilbing gabay sa daloy ng balita at tagataguyod ng malayang pamamahayag."</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Connective Line decoration -->
+                    <div class="hidden md:block w-0.5 h-6 bg-maroon/40 mx-auto -my-12"></div>
+
+                    <!-- Second Tier: Associate Editor / Kawaksing Patnugot -->
+                    <div class="flex justify-center pt-4">
+                        <div class="relative bg-gradient-to-b from-teal/20 to-slate-900 p-5 rounded-xl border border-teal/45 text-center max-w-xs w-full shadow-lg">
+                            <div class="absolute -top-5 left-1/2 -translate-x-1/2 w-10 h-10 rounded-full bg-teal flex items-center justify-center border-2 border-slate-950 text-white shadow-md">
+                                <i class="fa-solid fa-feather-pointed text-xs"></i>
+                            </div>
+                            <div class="mt-3">
+                                <span class="text-gold font-bold text-[10px] uppercase tracking-wider block mb-1">Kawaksing Patnugot (Associate Editor)</span>
+                                <h4 class="text-md font-serif font-bold text-white">Gian Carl A. Alilao</h4>
+                                <p class="text-[11px] text-slate-400 mt-1">Katuwang sa pagpaplano, pagsusuri, at pagtiyak ng kalidad ng bawat isyu.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Connective Line -->
+                    <div class="hidden md:block w-0.5 h-6 bg-maroon/40 mx-auto -my-12"></div>
+
+                    <!-- Third Tier: Managing Editors (Internal and External) -->
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-3xl mx-auto pt-4">
+                        <!-- Internal -->
+                        <div class="bg-gradient-to-b from-slate-900 to-slate-950 p-5 rounded-xl border border-slate-800 text-center relative shadow-lg hover:border-maroon/30 transition-all">
+                            <div class="absolute -top-5 left-1/2 -translate-x-1/2 w-10 h-10 rounded-full bg-slate-850 flex items-center justify-center border-2 border-slate-950 text-gold shadow-md">
+                                <i class="fa-solid fa-shield-halved text-xs"></i>
+                            </div>
+                            <div class="mt-3">
+                                <span class="text-gold font-bold text-[10px] uppercase tracking-wider block mb-1">Tagapamahalang Patnugot Internal</span>
+                                <h4 class="text-md font-serif font-bold text-white">Juan Dela Cruz</h4>
+                                <p class="text-[11px] text-slate-400 mt-1">Namamahala sa produksyon, badyet, at panloob na organisasyon ng mga manunulat.</p>
+                            </div>
+                        </div>
+                        <!-- External -->
+                        <div class="bg-gradient-to-b from-slate-900 to-slate-950 p-5 rounded-xl border border-slate-800 text-center relative shadow-lg hover:border-maroon/30 transition-all">
+                            <div class="absolute -top-5 left-1/2 -translate-x-1/2 w-10 h-10 rounded-full bg-slate-850 flex items-center justify-center border-2 border-slate-950 text-gold shadow-md">
+                                <i class="fa-solid fa-globe text-xs"></i>
+                            </div>
+                            <div class="mt-3">
+                                <span class="text-gold font-bold text-[10px] uppercase tracking-wider block mb-1">Tagapamahalang Patnugot Eksternal</span>
+                                <h4 class="text-md font-serif font-bold text-white">Juana Dela Cruz</h4>
+                                <p class="text-[11px] text-slate-400 mt-1">Umuugnay sa komunidad, ugnayan ng paaralan sa labas, at pangkalahatang distribusyon.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Connective Line -->
+                    <div class="hidden md:block w-0.5 h-6 bg-maroon/40 mx-auto -my-12"></div>
+
+                    <!-- Fourth Tier: Section Editors -->
+                    <div class="pt-4">
+                        <h4 class="text-center text-xs uppercase tracking-widest text-gold mb-8 font-semibold">Mga Patnugot ng Seksyon (Section Editors)</h4>
+                        
+                        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                            
+                            <!-- News Editor -->
+                            <div class="bg-slate-900 p-4 rounded-xl border border-slate-800 hover:border-maroon/40 transition-all duration-300">
+                                <span class="text-[10px] font-bold text-maroon-light uppercase tracking-wider block mb-1">Patnugot sa Balita (News)</span>
+                                <h5 class="text-sm font-bold text-white">Juan Dela Cruz</h5>
+                                <p class="text-xs text-slate-400 mt-1">Namamahala sa mabilis at kritikal na pag-uulat ng mga pampaaralang kaganapan.</p>
+                            </div>
+
+                            <!-- Editorial Editor -->
+                            <div class="bg-slate-900 p-4 rounded-xl border border-slate-800 hover:border-maroon/40 transition-all duration-300">
+                                <span class="text-[10px] font-bold text-maroon-light uppercase tracking-wider block mb-1">Patnugot sa Editoryal (Editorial)</span>
+                                <h5 class="text-sm font-bold text-white">Juana Dela Cruz</h5>
+                                <p class="text-xs text-slate-400 mt-1">Boses ng pahayagan ukol sa mahahalagang usapin at patakarang pampaaralan.</p>
+                            </div>
+
+                            <!-- Features Editor -->
+                            <div class="bg-slate-900 p-4 rounded-xl border border-slate-800 hover:border-maroon/40 transition-all duration-300">
+                                <span class="text-[10px] font-bold text-maroon-light uppercase tracking-wider block mb-1">Patnugot sa Lathalain (Features)</span>
+                                <h5 class="text-sm font-bold text-white">Juan Dela Cruz</h5>
+                                <p class="text-xs text-slate-400 mt-1">Humahawak sa mga malikhain, makasining, at makabagbag-pusong kuwento ng mag-aaral.</p>
+                            </div>
+
+                            <!-- Sports Editor -->
+                            <div class="bg-slate-900 p-4 rounded-xl border border-slate-800 hover:border-maroon/40 transition-all duration-300">
+                                <span class="text-[10px] font-bold text-maroon-light uppercase tracking-wider block mb-1">Patnugot sa Palakasan (Sports)</span>
+                                <h5 class="text-sm font-bold text-white">Juana Dela Cruz</h5>
+                                <p class="text-xs text-slate-400 mt-1">Nag-uulat ng mga laro, tunggalian, at katanyagan ng atleta ng Malacampa.</p>
+                            </div>
+
+                            <!-- Sci-Tech Editor -->
+                            <div class="bg-slate-900 p-4 rounded-xl border border-slate-800 hover:border-maroon/40 transition-all duration-300">
+                                <span class="text-[10px] font-bold text-maroon-light uppercase tracking-wider block mb-1">Patnugot sa Agham at Teknolohiya</span>
+                                <h5 class="text-sm font-bold text-white">Juan Dela Cruz</h5>
+                                <p class="text-xs text-slate-400 mt-1">Naglalahad ng bagong kaalaman sa siyensya, kalikasan, kalusugan, at teknolohiya.</p>
+                            </div>
+
+                            <!-- Broadcast Editor -->
+                            <div class="bg-slate-900 p-4 rounded-xl border border-slate-800 hover:border-teal/40 transition-all duration-300">
+                                <span class="text-[10px] font-bold text-teal-light uppercase tracking-wider block mb-1">Broadcast Editor</span>
+                                <h5 class="text-sm font-bold text-white">Sean Arkyn Benj L. Felix</h5>
+                                <p class="text-xs text-slate-400 mt-1">Directs and oversees scriptwriting, vocal flows, and multimedia broadcast formats.</p>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Publication Staff Section -->
+                <div class="pt-8 space-y-6">
+                    <div class="text-center border-b border-teal/20 pb-4 max-w-xl mx-auto">
+                        <h3 class="font-serif font-black text-xl text-white tracking-wider">PUBLICATION STAFF</h3>
+                        <p class="text-xs text-slate-400 mt-1 uppercase tracking-widest text-teal-light">Architects of Art and Composition</p>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 max-w-4xl mx-auto">
+                        <!-- Chief Photojournalist -->
+                        <div class="bg-slate-900/60 p-5 rounded-xl border border-slate-800 hover:border-teal/40 transition-all text-center">
+                            <div class="w-10 h-10 rounded-lg bg-teal/20 text-teal-light flex items-center justify-center mx-auto mb-3">
+                                <i class="fa-solid fa-camera text-sm"></i>
+                            </div>
+                            <span class="text-[10px] font-bold text-slate-400 uppercase tracking-wider block mb-1">Chief Photojournalist</span>
+                            <h5 class="text-sm font-bold text-white">Juana Dela Cruz</h5>
+                            <p class="text-xs text-slate-500 mt-1">Telling powerful, unscripted visual stories through master photography.</p>
+                        </div>
+
+                        <!-- Chief Layout Artist -->
+                        <div class="bg-slate-900/60 p-5 rounded-xl border border-slate-800 hover:border-teal/40 transition-all text-center">
+                            <div class="w-10 h-10 rounded-lg bg-teal/20 text-teal-light flex items-center justify-center mx-auto mb-3">
+                                <i class="fa-solid fa-compass-drafting text-sm"></i>
+                            </div>
+                            <span class="text-[10px] font-bold text-slate-400 uppercase tracking-wider block mb-1">Chief Layout Artist</span>
+                            <h5 class="text-sm font-bold text-white">Juan Dela Cruz</h5>
+                            <p class="text-xs text-slate-500 mt-1">Handling newspaper layout aesthetics, color harmony, and text flows.</p>
+                        </div>
+
+                        <!-- Chief Cartoonist -->
+                        <div class="bg-slate-900/60 p-5 rounded-xl border border-slate-800 hover:border-teal/40 transition-all text-center">
+                            <div class="w-10 h-10 rounded-lg bg-teal/20 text-teal-light flex items-center justify-center mx-auto mb-3">
+                                <i class="fa-solid fa-palette text-sm"></i>
+                            </div>
+                            <span class="text-[10px] font-bold text-slate-400 uppercase tracking-wider block mb-1">Chief Cartoonist</span>
+                            <h5 class="text-sm font-bold text-white">Derick Miel E. Serdena</h5>
+                            <p class="text-xs text-slate-500 mt-1">Illustrating powerful editorial commentary with high metaphorical value.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Join / Submit Section -->
+    <section id="join" class="py-24 bg-slate-950 relative overflow-hidden">
+        <!-- Accent circles -->
+        <div class="absolute -bottom-24 -left-24 w-80 h-80 rounded-full bg-maroon/15 blur-3xl"></div>
+        <div class="absolute -top-24 -right-24 w-80 h-80 rounded-full bg-gold/15 blur-3xl"></div>
+
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="bg-gradient-to-br from-slate-900 to-teal-dark/30 p-8 sm:p-12 rounded-3xl border border-teal/30 shadow-2xl">
+                <div class="text-center max-w-2xl mx-auto mb-10">
+                    <div class="inline-flex items-center justify-center w-14 h-14 rounded-full bg-gold text-slate-900 mb-4 shadow-lg shadow-gold/20">
+                        <i class="fa-solid fa-pen-nib text-2xl"></i>
+                    </div>
+                    <h2 class="text-3xl font-serif font-bold text-white">Join the Campus Press</h2>
+                    <p class="text-slate-300 mt-2 text-sm">
+                        Are you a student of Malacampa National High School? Whether you draw, write, broadcast, capture pictures, or format templates, we have a place for you. Submit your interest now!
+                    </p>
+                </div>
+
+                <!-- Mock Form -->
+                <form id="submission-form" onsubmit="handleFormSubmit(event)" class="space-y-6">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-xs font-bold text-gold uppercase tracking-wider mb-2">Full Name</label>
+                            <input type="text" id="form-name" required placeholder="Juan Dela Cruz" class="w-full bg-slate-950/80 border border-slate-800 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-gold transition-colors">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-gold uppercase tracking-wider mb-2">Grade & Section</label>
+                            <input type="text" id="form-grade" required placeholder="Grade 10 - Rizal" class="w-full bg-slate-950/80 border border-slate-800 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-gold transition-colors">
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-xs font-bold text-gold uppercase tracking-wider mb-2">Preferred Medium</label>
+                            <select id="form-medium" onchange="updateCategoriesDropdown()" class="w-full bg-slate-950/80 border border-slate-800 rounded-xl px-4 py-3 text-sm text-slate-300 focus:outline-none focus:border-gold transition-colors">
+                                <option value="innervoice">The 1nnervoice (English)</option>
+                                <option value="kadawyan">Kadawyan (Filipino)</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-gold uppercase tracking-wider mb-2">Target Journalism Category</label>
+                            <select id="form-category" class="w-full bg-slate-950/80 border border-slate-800 rounded-xl px-4 py-3 text-sm text-slate-300 focus:outline-none focus:border-gold transition-colors">
+                                <!-- Options will be dynamically populated -->
+                            </select>
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-bold text-gold uppercase tracking-wider mb-2">Brief Statement of Interest or Link to Sample Work</label>
+                        <textarea id="form-message" rows="4" required placeholder="Tell us why you want to join, or paste a link to your online drive, articles, drawings, or photography..." class="w-full bg-slate-950/80 border border-slate-800 rounded-xl p-4 text-sm text-white focus:outline-none focus:border-gold transition-colors resize-none"></textarea>
+                    </div>
+
+                    <div class="text-center">
+                        <button type="submit" class="inline-flex items-center space-x-2 px-8 py-3.5 bg-gradient-to-r from-gold via-maroon to-maroon-dark hover:from-maroon hover:to-gold text-white font-bold rounded-xl shadow-lg transition-all duration-300 transform hover:-translate-y-0.5">
+                            <i class="fa-solid fa-paper-plane mr-2"></i>
+                            <span>Submit Application Interest</span>
+                        </button>
+                    </div>
+                </form>
+
+                <!-- Success Alert (Hidden initially) -->
+                <div id="success-message" class="hidden mt-6 p-6 bg-teal/20 border border-teal rounded-xl text-center space-y-3">
+                    <div class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-teal text-white">
+                        <i class="fa-solid fa-circle-check text-2xl"></i>
+                    </div>
+                    <h4 class="text-lg font-bold text-white">Application Received!</h4>
+                    <p class="text-xs text-slate-300 max-w-md mx-auto">
+                        Your submission has been catalogued. Please expect our Managing Editors to reach out to you within the week for tryouts! Keep writing and inspiring minds!
+                    </p>
+                    <button onclick="resetForm()" class="mt-2 text-xs text-gold underline hover:text-white">Submit another entry</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="bg-slate-950 border-t border-slate-800 text-slate-400 py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-12 mb-12">
+                
+                <!-- School Info -->
+                <div class="md:col-span-5 space-y-4">
+                    <div class="flex items-center space-x-3">
+                        <div class="w-10 h-10 rounded-full bg-gradient-to-tr from-gold to-maroon flex items-center justify-center text-white">
+                            <span class="font-serif font-bold text-md text-slate-900">MN</span>
+                        </div>
+                        <div>
+                            <span class="block font-serif font-bold text-lg text-white">Malacampa NHS Campus Press</span>
+                            <span class="block text-[10px] uppercase tracking-widest text-teal-light">The Official Student Publications</span>
+                        </div>
+                    </div>
+                    <p class="text-xs text-slate-400 max-w-sm leading-relaxed">
+                        Dedicated to factual, courageous campus reporting and nurturing creative talent across all guidelines of the National Schools Press Conference.
+                    </p>
+                    <div class="text-xs space-y-1">
+                        <p class="text-slate-500">Malacampa, Camiling, Tarlac, Philippines</p>
+                        <p class="text-slate-500">Region III - Central Luzon</p>
+                    </div>
+                </div>
+
+                <!-- Navigation Links Quicklinks -->
+                <div class="md:col-span-3 space-y-4">
+                    <h4 class="text-sm font-bold text-white uppercase tracking-wider">Publications</h4>
+                    <ul class="space-y-2 text-xs">
+                        <li>
+                            <a href="#publications-section" onclick="switchPublication('kadawyan')" class="hover:text-gold transition-colors">
+                                Kadawyan (Filipino Category)
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#publications-section" onclick="switchPublication('innervoice')" class="hover:text-gold transition-colors">
+                                The 1nnervoice (English Category)
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#editorial" class="hover:text-gold transition-colors">Editorial Boards & Staff</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Technical Advisory / External Links -->
+                <div class="md:col-span-4 space-y-4">
+                    <h4 class="text-sm font-bold text-white uppercase tracking-wider">Join & Collaborate</h4>
+                    <p class="text-xs text-slate-400">
+                        Interested in sponsoring our printed magazines/broadsheets or suggesting news coverages? Write directly to us.
+                    </p>
+                    <!-- Small Social Icons -->
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-9 h-9 rounded-full bg-slate-900 flex items-center justify-center text-slate-400 hover:text-gold hover:bg-slate-800 transition-colors">
+                            <i class="fa-brands fa-facebook-f text-sm"></i>
+                        </a>
+                        <a href="#" class="w-9 h-9 rounded-full bg-slate-900 flex items-center justify-center text-slate-400 hover:text-gold hover:bg-slate-800 transition-colors">
+                            <i class="fa-brands fa-x-twitter text-sm"></i>
+                        </a>
+                        <a href="#" class="w-9 h-9 rounded-full bg-slate-900 flex items-center justify-center text-slate-400 hover:text-gold hover:bg-slate-800 transition-colors">
+                            <i class="fa-solid fa-envelope text-sm"></i>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="border-t border-slate-900 pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500">
+                <p>© 2026 Malacampa National High School School Paper Division. All Rights Reserved.</p>
+                <div class="flex space-x-4 mt-4 sm:mt-0">
+                    <a href="#" class="hover:text-slate-400 transition-colors">Privacy Policy</a>
+                    <a href="#" class="hover:text-slate-400 transition-colors">DepEd Division of Tarlac</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom JavaScript Controllers -->
+    <script>
+        // Set up NSPC Category Dropdown options depending on the chosen language/publication selection
+        const categoriesData = {
+            innervoice: [
+                { value: "news", label: "News Writing (Patnugot sa Balita)" },
+                { value: "editorial", label: "Editorial Writing (Patnugot sa Editoryal)" },
+                { value: "features", label: "Feature Writing (Patnugot sa Lathalain)" },
+                { value: "sports", label: "Sports Writing (Patnugot sa Palakasan)" },
+                { value: "scitech", label: "Science & Technology Writing" },
+                { value: "broadcasting", label: "Radio & TV Broadcasting" },
+                { value: "photojournalism", label: "Photojournalism Staff" },
+                { value: "layout", label: "Layout & Graphic Design" },
+                { value: "cartooning", label: "Editorial Cartooning" }
+            ],
+            kadawyan: [
+                { value: "news-fil", label: "Pagsulat ng Balita (News)" },
+                { value: "editorial-fil", label: "Pangulong Tudling/Editoryal" },
+                { value: "features-fil", label: "Pagsulat ng Lathalain (Features)" },
+                { value: "sports-fil", label: "Balitang Isport (Sports Writing)" },
+                { value: "scitech-fil", label: "Agham at Teknolohiya" },
+                { value: "broadcasting-fil", label: "Pagsahimpapawid (Broadcasting)" },
+                { value: "photojournalism-fil", label: "Larawang Pampamahayagan" },
+                { value: "layout-fil", label: "Disenyo at Pag-aanyo" },
+                { value: "cartooning-fil", label: "Pagguhit ng Editoryal Kartun" }
+            ]
+        };
+
+        // Mobile Menu Toggling
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Initialize Form
+        window.addEventListener('DOMContentLoaded', () => {
+            updateCategoriesDropdown();
+        });
+
+        // Toggle publication section views (Kadawyan vs The 1nnervoice)
+        function switchPublication(pub) {
+            const paneKadawyan = document.getElementById('pane-kadawyan');
+            const paneInnervoice = document.getElementById('pane-innervoice');
+            const btnKadawyan = document.getElementById('btn-kadawyan');
+            const btnInnervoice = document.getElementById('btn-innervoice');
+
+            if (pub === 'kadawyan') {
+                // Show Kadawyan
+                paneKadawyan.classList.remove('hidden');
+                setTimeout(() => {
+                    paneKadawyan.classList.add('opacity-100', 'scale-100');
+                    paneKadawyan.classList.remove('opacity-0', 'scale-95');
+                }, 50);
+
+                // Hide InnerVoice
+                paneInnervoice.classList.add('hidden', 'opacity-0', 'scale-95');
+                paneInnervoice.classList.remove('opacity-100', 'scale-100');
+
+                // Toggle Button Styling
+                btnKadawyan.className = "px-6 py-2.5 rounded-full font-serif font-bold text-sm transition-all duration-300 flex items-center space-x-2 bg-maroon text-white shadow-lg";
+                btnInnervoice.className = "px-6 py-2.5 rounded-full font-sans font-bold text-sm transition-all duration-300 flex items-center space-x-2 text-slate-400 hover:text-gold";
+            } else {
+                // Show InnerVoice
+                paneInnervoice.classList.remove('hidden');
+                setTimeout(() => {
+                    paneInnervoice.classList.add('opacity-100', 'scale-100');
+                    paneInnervoice.classList.remove('opacity-0', 'scale-95');
+                }, 50);
+
+                // Hide Kadawyan
+                paneKadawyan.classList.add('hidden', 'opacity-0', 'scale-95');
+                paneKadawyan.classList.remove('opacity-100', 'scale-100');
+
+                // Toggle Button Styling
+                btnInnervoice.className = "px-6 py-2.5 rounded-full font-sans font-bold text-sm transition-all duration-300 flex items-center space-x-2 bg-gold text-slate-950 shadow-lg";
+                btnKadawyan.className = "px-6 py-2.5 rounded-full font-serif font-bold text-sm transition-all duration-300 flex items-center space-x-2 text-slate-400 hover:text-maroon-light";
+            }
+        }
+
+        // Toggle Editorial Board Views
+        function toggleBoard(boardId) {
+            const boardFilipino = document.getElementById('board-filipino');
+            const boardEnglish = document.getElementById('board-english');
+            const tabFilipino = document.getElementById('tab-board-filipino');
+            const tabEnglish = document.getElementById('tab-board-english');
+
+            if (boardId === 'board-filipino') {
+                // Show Filipino
+                boardFilipino.classList.remove('hidden');
+                setTimeout(() => {
+                    boardFilipino.classList.add('opacity-100', 'scale-100');
+                    boardFilipino.classList.remove('opacity-0', 'scale-95');
+                }, 50);
+
+                // Hide English
+                boardEnglish.classList.add('hidden', 'opacity-0', 'scale-95');
+                boardEnglish.classList.remove('opacity-100', 'scale-100');
+
+                // Update tab buttons
+                tabFilipino.className = "px-5 py-2 rounded-full font-bold text-xs uppercase tracking-widest transition-all duration-300 bg-maroon text-white border border-maroon";
+                tabEnglish.className = "px-5 py-2 rounded-full font-bold text-xs uppercase tracking-widest transition-all duration-300 bg-slate-900 text-slate-400 hover:text-gold border border-slate-800";
+            } else {
+                // Show English
+                boardEnglish.classList.remove('hidden');
+                setTimeout(() => {
+                    boardEnglish.classList.add('opacity-100', 'scale-100');
+                    boardEnglish.classList.remove('opacity-0', 'scale-95');
+                }, 50);
+
+                // Hide Filipino
+                boardFilipino.classList.add('hidden', 'opacity-0', 'scale-95');
+                boardFilipino.classList.remove('opacity-100', 'scale-100');
+
+                // Update tab buttons
+                tabEnglish.className = "px-5 py-2 rounded-full font-bold text-xs uppercase tracking-widest transition-all duration-300 bg-gold text-slate-900 border border-gold";
+                tabFilipino.className = "px-5 py-2 rounded-full font-bold text-xs uppercase tracking-widest transition-all duration-300 bg-slate-900 text-slate-400 hover:text-maroon border border-slate-800";
+            }
+        }
+
+        // Populate Target Journalism Category list on medium select change
+        function updateCategoriesDropdown() {
+            const medium = document.getElementById('form-medium').value;
+            const categorySelect = document.getElementById('form-category');
+            
+            // Clear current options
+            categorySelect.innerHTML = '';
+
+            // Pop elements
+            const items = categoriesData[medium];
+            items.forEach(category => {
+                const opt = document.createElement('option');
+                opt.value = category.value;
+                opt.textContent = category.label;
+                categorySelect.appendChild(opt);
+            });
+        }
+
+        // Handle interactive Mock Form Submission (No Alerts)
+        function handleFormSubmit(event) {
+            event.preventDefault();
+            
+            // Collect form details
+            const name = document.getElementById('form-name').value;
+            const grade = document.getElementById('form-grade').value;
+            const medium = document.getElementById('form-medium').value;
+            const category = document.getElementById('form-category').value;
+            const message = document.getElementById('form-message').value;
+
+            // Simple mock processing animation
+            const form = document.getElementById('submission-form');
+            const successMsg = document.getElementById('success-message');
+
+            form.classList.add('opacity-50', 'pointer-events-none');
+            
+            setTimeout(() => {
+                form.classList.add('hidden');
+                form.classList.remove('opacity-50', 'pointer-events-none');
+                successMsg.classList.remove('hidden');
+                successMsg.classList.add('animate-fadeIn');
+            }, 1000);
+        }
+
+        function resetForm() {
+            document.getElementById('submission-form').reset();
+            document.getElementById('submission-form').classList.remove('hidden');
+            document.getElementById('success-message').classList.add('hidden');
+            updateCategoriesDropdown();
+        }
+    </script>
+</body>
+</html>
